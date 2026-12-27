@@ -1,17 +1,11 @@
-
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/pianoIcon.svg" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Mea+Culpa&family=Instrument+Sans:wght@400;500;700&display=swap"
-    />
-    <link rel="stylesheet" href="css/flaticon.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- shared-head -->
     <title>Liz Sesler-Beckman – Pianist in Erie, PA</title>
     <meta name="description" content="Liz Sesler-Beckman is an experienced jazz and classical pianist and accompanist based in Erie, PA, available for hire in the Erie and Buffalo, NY area. Contact her for events, accompaniment, and piano lessons." />
+
+    <link rel="canonical" href="https://lizseslerbeckman.com/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -19,15 +13,6 @@
     <meta property="og:title" content="Liz Sesler-Beckman – Pianist in Erie, PA" />
     <meta property="og:description" content="Experienced jazz and classical pianist and accompanist available for hire in Erie, PA and the Buffalo, NY area." />
     <meta property="og:image" content="https://lizseslerbeckman.com/headshot.jpg" />
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YE9BKW4RVP"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-YE9BKW4RVP');
-    </script>
 
     <!-- Schema.org structured data -->
     <script type="application/ld+json">
@@ -45,7 +30,39 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <!-- shared-header -->
+    <main>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8 mt-10 my-auto">
+        <!-- LEFT COLUMN: Large image -->
+        <div class="w-full md:w-1/2">
+          <img
+            src="/header.jpg"
+            alt="Liz Sesler-Beckman, pianist in Erie, PA"
+            class="w-full h-auto object-cover"
+          />
+        </div>
+        <div class="w-full md:w-1/2 text-left">
+          <h1 class="text-3xl font-semibold my-3 font-[Gloock]">
+            Bringing Music to Life
+          </h1>
+          <h2 class="text-xl font-semibold my-3 font-[Gloock] italic">
+            The Artistry of Liz Sesler-Beckman
+          </h2>
+          <p class="my-2 leading-relaxed font-[Instrument_Sans]">
+            I am an experienced jazz and classical pianist and accompanist based in
+            Erie, PA, also serving the Buffalo, NY area. Whether you’re looking for
+            music to elevate a special occasion or lessons to grow your skills, I’m
+            here to help.
+          </p>
+          <p class="my-2 leading-relaxed font-[Instrument_Sans]">
+            If you are interested in hiring me to play for your event or to inquire
+            about lessons, please contact:
+            <a class="text-blue-500" href="mailto:lizseslerbeckman@gmail.com">
+              lizseslerbeckman@gmail.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </main>
   </body>
 </html>

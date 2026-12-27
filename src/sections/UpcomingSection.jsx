@@ -1,5 +1,5 @@
 
-import React, { useEffect, useState, useRef } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import CalendarMonthIcon from '@mui/icons-material/CalendarMonth';
 import LocationOnIcon from '@mui/icons-material/LocationOn';
 import { convert } from 'ical2json';
@@ -90,11 +90,7 @@ const UpcomingSection = () => {
     };
 
     return (
-        <section className="max-w-screen-xl mx-auto px-4 py-8">
-            <h1 className="text-3xl font-semibold mb-6 font-[Gloock] text-center">
-                Upcoming Events
-            </h1>
-
+        <>
             {loading && <p className="text-center">Loading events...</p>}
             {!loading && error && (
                 <p className="text-red-500 text-center">Error: {error}</p>
@@ -131,7 +127,7 @@ const UpcomingSection = () => {
                     ))}
                 </ul>
             )}
-        </section>
+        </>
     );
 };
 

@@ -1,6 +1,6 @@
 # lizseslerbeckman.com
 
-Portfolio site for Liz Sesler-Beckman, pianist in Erie, PA. Built with React + Vite, hosted on GitHub Pages.
+Portfolio site for Liz Sesler-Beckman, pianist in Erie, PA. Built with Vite and hosted on GitHub Pages. React powers the live calendar on the Upcoming page.
 
 ## Development
 
@@ -10,6 +10,8 @@ Install dependencies and start the local dev server:
 npm install
 npm run dev
 ```
+
+Edit page content in `index.html`, `about/index.html`, `upcoming/index.html`, or `resonance-trio/index.html`. The shared header and head markup are in `src/partials/`.
 
 ## Deployment
 
